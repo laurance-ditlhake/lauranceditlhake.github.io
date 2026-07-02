@@ -8,4 +8,4 @@ Personal portfolio website for Laurance Ditlhake, Operations & Project Professio
 - `Laurance_Ditlhake_5S_Fishbone_Presentation.pdf` — 5S & Fishbone Diagram Presentation
 
 ## Live Site
-This site is hosted at: https://[yourusername].github.io
+This site is hosted at: https://[lauranceditlhake].github.io
